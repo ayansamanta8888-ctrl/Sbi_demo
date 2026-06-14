@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Hello, World!</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <div class="logo-bg"></div>
+
+<header id="header">
+    <div class="logo"></div>
+    <div class="branch">
+      <h1 style="text-align: right;" class="bn">STATE BANK OF INDIA,<input class="branch_name" >BRANCH<br>
+        <p style="text-align: right;">SAVINGS BANK ACCOUNT CLOSURE FORM</p>
+      </h1>
+    </div>
+</header>
+<table class="date_table1" border="1">
+    <tr>
+      <th>Date</th>
+      <td><input type="number" min="0" 
+       max="99" 
+       oninput="if(this.value.length > 2) this.value = this.value.slice(0, 2);"></td>
+      <td><input type="number" min="0" 
+       max="99" 
+       oninput="if(this.value.length > 2) this.value = this.value.slice(0, 2);"></td>
+      <td><input type="number" min="0" 
+       max="99" 
+       oninput="if(this.value.length > 4) this.value = this.value.slice(0, 4);"></td>
+   </tr>
+</table>
+<div class="t2">
+<table  class="date_table2" border="1">
+ <tr>
+    <th>Name of A/C Holder</th>
+       <td colspan="3">(1)<input class="Ac_1" type="text" style="width: 100%;"></td>
+ </tr>
+ <tr>
+    <th><input class="text" type="text"></th>
+       <td colspan="3">(2)<input class="Ac_2" type="text" style="width: 100%;"></td>
+ </tr>
+ <tr>
+    <th>Account No.</th>
+      <td><input class="Ac" type="text"></td>
+    <th>Mobile No.</th>
+      <td><input class="M_no" type="text"></td>
+</tr>
+</table>
+</div>
+<p class="para">I/we request you to close my/your account maintained at your branch as<br><input type="text"><br>on closure of my/our account,please pay me/us balance in my/your account after recovering usual bank charges,as under;(please whichever is applicable) </p>
+
+
+
+
+<table  class="date_table3" border="1">
+    <tr>
+        <th>Name of A/C Holder</th>
+            <td colspan="3"><input class="Ac_1" type="text" style="width: 100%;"></td>
+  </tr>
+  <tr>
+      <th>Account No.</th>
+        <td colspan="3"><input class="Ac_1" type="text" style="width: 100%;"></td>
+  </tr>
+  <tr>
+      <th>Name of Bank</th>
+        <td><input class="Ac" type="text"></td>
+      <th>Branch</th>
+        <td><input class="M_no" type="text"></td>
+  </tr>  
+  <tr>
+     <th>District</th>
+       <td><input class="Ac" type="text"></td>
+     <th>State</th>
+        <td><input class="M_no" type="text"></td>
+ </tr>  
+ <tr>
+    <th>Branch Code No.</th>
+       <td><input class="Ac" type="text"></td>
+    <th>IFSC/BIC No.</th>
+        <td><input class="M_no" type="text"></td>
+ </tr>
+</table>
+
+<p class="check">*I/we confirm that no cheque book is issued to me/us on the said account.</p><br><br>
+<p class="req">*I/we enclose here with unused cheque Book No.<input type="text"> to <input type="text"> for necessary action. (*Strick out whichever is not applicable )</p>
+
+<table  class="date_table4" border="1">
+ <tr>
+    <th colspan="2"><input class="text" type="text"></th>
+       <td colspan="2"><input class="Ac_2" type="text" style="width: 100%;"></td>
+ </tr>
+ <tr>
+    <th class="no-right-border">Name:</th>
+      <td><input class="Ac" type="text"></td>
+    <th class="no-right-border">Name:</th>
+      <td><input class="M_no" type="text"></td>
+</tr>
+</table>
+
+<div class="dashed"></div>
+<div class="dashed"></div>
+<a href="#">For Office Use</a><br><br>
+<div class="sign">
+<p class="same">Account  holder(s) signature(s) verified<br>please close a/c</p>
+<p class="same">Charges recovered & A/c closed on<br><input  type="number">/DC No.<input type="number"></p>
+</div>
+</body>
+<footer>
+   <p style="text-align: left;">Officer In-Charge</p>
+   <p style="text-align: right;">Assistant</p>
+</footer>
+</html>
